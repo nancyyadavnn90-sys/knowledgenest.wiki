@@ -1,0 +1,62 @@
+Frontend
+
+Fully responsive pages
+
+Clean UI created with HTML + CSS
+
+Search bars, grids, cards, filters
+
+Dynamic facts/cards
+
+⚙ JavaScript
+
+OOP used in topics page (class Topic + TopicManager)
+
+JSON-powered pages:
+
+animala.html → JSON Page 1
+
+history.html → JSON Page 2
+
+Search functionality
+
+Load-more button
+
+DOM manipulation
+
+Backend (Express.js)
+
+Routing
+
+Serve static files
+
+Render EJS templates
+
+JSON parsing middleware
+
+Template Engine
+
+Common header & footer included using EJS:
+
+/views/partials/header.ejs
+
+/views/partials/footer.ejs
+
+🗄 MongoDB (Mongoose)
+
+Full CRUD:
+
+Operation	Route	Function
+Create Fact	POST /facts/add	Adds new fact
+Read Facts	GET /history	Displays all facts
+Update Fact	POST /facts/update/:id	Edits a fact
+Delete Fact	POST /facts/delete/:id	Removes a fact
+🛠 Prerequisites
+
+Install these before running the project:
+
+Node.js (v16+ recommended)
+
+MongoDB (local or online Atlas)
+
+Git
